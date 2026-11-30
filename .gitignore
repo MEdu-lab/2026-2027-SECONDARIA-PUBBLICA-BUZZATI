@@ -426,3 +426,10 @@ $RECYCLE.BIN/
 *.ptx
 *.rpp
 *.aup3
+
+### Obsidian ###
+# Questo repo compila un PDF a ogni push che non tocchi resoconti/, idee/ o
+# materiali/. La cartella .obsidian cambia in continuazione (layout, file
+# aperto, posizione del cursore): se finisse in git, il commit automatico
+# ogni 30 minuti farebbe ripartire la compilazione LaTeX a vuoto.
+.obsidian/

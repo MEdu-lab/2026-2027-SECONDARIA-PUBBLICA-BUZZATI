@@ -22,4 +22,5 @@
 - due cavi jack-jack sbilanciati
 - tre cavi xlr
 - una DI box
+- prova da obsidian a github
   
