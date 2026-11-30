@@ -15,6 +15,8 @@
 - tastiera (una persona)
 - un microfono sm58 per voce (una persona)
 
+&nbsp;
+
 - extra - un hand pan 
 - due mixer
 - due cavi jack-jack sbilanciati
