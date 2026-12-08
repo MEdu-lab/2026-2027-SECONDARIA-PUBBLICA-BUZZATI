@@ -10,10 +10,12 @@ stessa cosa provando ad interpretare un foglio con schizzi musicali, segni gesti
 un'idea potrebbe essere quella di dividersi in tre gruppi e far fare ad ognuno un disegno con schizzi e materiale grafico che poi viene consegnato all'insaputa al gruppo accanto 
 
 
-
 A -> B  
+
 B -> C
+
 C -> A
+
 
 compito: registrazione con il proprio telefono di un suono fatto a casa con materiale non musicale - montaggio in classe e scoperta di trasformazione musicale partendo da un suono semplice.
 
