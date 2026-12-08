@@ -8,6 +8,9 @@ Improvvisazione con piccole percussioni (e anche altri strumenti eventualmente) 
 senza preparazione ci si butta e si prova a tirare fuori qualcosa insieme.
 stessa cosa provando ad interpretare un foglio con schizzi musicali, segni gesti e cose del genere...sia forniti che eventualmente disegnati da loro.
 un'idea potrebbe essere quella di dividersi in tre gruppi e far fare ad ognuno un disegno con schizzi e materiale grafico che poi viene consegnato all'insaputa al gruppo accanto 
+
+
+
 A -> B  
 B -> C
 C -> A
