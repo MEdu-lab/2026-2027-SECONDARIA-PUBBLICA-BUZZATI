@@ -12,5 +12,7 @@ come farli dirigere?
 l'altra attività da poter fare è 1-3-5-7-9 come body percussion con tutte le possibili variabili
 
 
+Lezione 04:
+
 
 
