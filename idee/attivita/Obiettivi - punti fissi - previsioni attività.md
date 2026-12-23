@@ -1,5 +1,7 @@
 # Raccolta di idee
 
+#### Proposte, scalette, previsioni, recap:
+
 Lezione 03: 
 
 Prima parte dell'attività
@@ -12,7 +14,7 @@ come farli dirigere?
 l'altra attività da poter fare è 1-3-5-7-9 come body percussion con tutte le possibili variabili
 
 
-Lezione 04:
+Lezione 05:
 
 
 
